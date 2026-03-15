@@ -122,7 +122,7 @@ To use the trained LiON model to predict the test data for this single split, ru
 chemprop_predict 
   --checkpoint_dir data/LNPDB_for_LiON/single_split/trained_model_checkpoints \
   --test_path data/LNPDB_for_LiON/single_split/test.csv \
-  --features_path data/LNPDB_for_LiON/single_split/train_extra_x.csv \
+  --features_path data/LNPDB_for_LiON/single_split/test_extra_x.csv \
   --preds_path data/LNPDB_for_LiON/single_split/test_results.csv
 ```
 
